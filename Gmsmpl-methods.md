@@ -145,6 +145,9 @@ first, let's put Attribute methods in one place and then explain each of them.
 7. setId(ID)
 8. removeId()
 
+
+***
+
 ### 1. addAttr(name,value)
 
 This function works to set an attribute to the element. 
@@ -198,3 +201,42 @@ This function works to remove the ID of the element.
 
 
 > If you type it with pure Javascript it would be: `document.querySelector(querySelector).classList.toggle(className);`
+
+
+***
+
+# Styling
+
+1. getCssStyle
+2. width
+3. height
+4. maxWidth
+5. maxHeight
+6. margin
+7. padding
+8. fontWeight
+9. fontFamily
+10. fontSize
+11. bg / background
+12. color
+13. border
+14. radius
+15. TLradius
+16. TRradius
+17. BLradius
+18. BRradius
+19. shadow
+20. position
+21. top
+22. bottom
+23. left
+24. right
+25. transform
+26. transition
+27. z / zIndex
+28. opacity
+29. display
+30. alignItems
+31. justify / justifyContent
+32. cursor
+33. listStyle
