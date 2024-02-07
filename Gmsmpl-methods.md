@@ -16,6 +16,7 @@ first, let's put Element methods in one place and then explain each of them.
 5. parent(order)
 6. child(querySelector)
 7. remove()
+8. event(event, callBack)
 
 
 ***
@@ -64,3 +65,101 @@ this function returns the element selected child has the same query selector you
 this function removes the element from the page.
 
 > If you type it with pure Javascript it would be: `document.querySelector(querySelector).remove()`
+
+### 8. event(event, callBack)
+This function sets an event listener to the element like [click, focus, input,...ETC].
+
+You choose the event you want to add in the first parameter.
+
+Then, you can start to call the function that will work when the event starts.
+
+> If you type it with pure Javascript it would be:`document.querySelector(querySelector).addEventListener(event, function);`
+
+### Example:
+
+1. With Gmsmpl:
+
+```
+gm('body')
+  .insert('div')
+  .insert('button')
+  .text('click me')
+  .event('click', _ => {
+    window.alert("it's works");
+  })
+  .parent(2) // will return to the body
+  .insert('div')
+  .html(`
+                  <p>This text inserted from the script file</p>
+                  <span>This element will be removed</span>
+                `)
+  .child('span')
+  .remove();
+           
+```
+
+The resulted HTML code:
+```
+<div>
+     <button>click me</button>
+</div>
+<div>
+      <p>This text inserted from the script file</p>                  
+</div>
+```
+
+2. without Gmsmpl
+```
+
+let body = document.querySelector('body'),
+  newDivElement_first = document.createElement('div'),
+  newDivElement_secound = document.createElement('div'),
+  newButtonElement = document.createElement('button');
+
+body.appendChild(newDivElement_first);
+newDivElement_first.appendChild(newButtonElement);
+newButtonElement.innerText = 'click me';
+newButtonElement.addEventListener('click', _ => {
+  window.alert("it's work");
+})
+body.appendChild(newDivElement_secound);
+newDivElement_secound.innerHTML = `<p>This text inserted from the script file</p>
+                  <span>This element will be removed</span>`;
+newDivElement_secound.querySelector('span').remove();
+
+
+```
+
+***
+
+# Attributes
+
+first, let's put Attribute methods in one place and then explain each of them.
+
+1. addAttr(name,value)
+2. getAttr(name)
+3. removeAttr(name)
+4. addClass(className)
+5. removeClass(className)
+6. toggleClass(className)
+7. setId(ID)
+8. removeId()
+
+### 1. addAttr(name,value)
+
+This function works to set an attribute to the element. 
+
+> If you type it with pure Javascript it would be: `document.querySelector(querySelector).setAttribute(name,value)`
+
+### 2. getAttr(name)
+
+This function works to return the selected attribute's value. 
+
+> If you type it with pure Javascript it would be: `document.querySelector(querySelector).getAttribute(name)`
+
+### 3. removeAttr(name)
+
+This function works to remove the selected attribute.
+
+> If you type it with pure Javascript it would be: `document.querySelector(querySelector).removeAttribute(name)`
+
