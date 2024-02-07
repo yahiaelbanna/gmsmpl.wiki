@@ -163,3 +163,38 @@ This function works to remove the selected attribute.
 
 > If you type it with pure Javascript it would be: `document.querySelector(querySelector).removeAttribute(name)`
 
+### 4. addClass(className)
+
+This function works to set a class to the element.
+className parameter could be:
+1. String : will create one class you type.
+2. Array  : will create all the classes in the array.
+
+> If you type it with pure Javascript it would be: 
+```
+document.querySelector(querySelector).classList.add(className[1]);
+document.querySelector(querySelector).classList.add(className[2]);
+....
+
+```
+
+### 5. removeClass(className)
+This function works to remove a class in the element.
+ClassName parameter must be "String"
+
+> If you type it with pure Javascript it would be: `document.querySelector(querySelector).classList.remove(className);`
+
+### 6. toggleClass(className)
+This function works to toggle a class in the element.
+ClassName parameter must be "String"
+
+> If you type it with pure Javascript it would be: `document.querySelector(querySelector).classList.toggle(className);`
+
+### 7. setId(ID)
+This function works to set the ID to the element.
+
+### 6. removeId()
+This function works to remove the ID of the element.
+
+
+> If you type it with pure Javascript it would be: `document.querySelector(querySelector).classList.toggle(className);`
