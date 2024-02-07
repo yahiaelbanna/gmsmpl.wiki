@@ -1,0 +1,21 @@
+* Installation 
+
+It's too simple. 
+we can put it in steps:
+1. Download Gmsmpl script file from [[https://github.com/yahaielbnna/gmsmpl/blob/main/gmsmpl.js][here]].
+2. put it in your project script files.
+3. call it at the top of the script files: 
+```
+<script src="[your scripts folder]/gmsmpl.js"></script>
+```
+4. Now you can use Gmsmpl power on your website 🦾.
+
+* Start coding 💻
+
+How can you start with Gmsmpl?
+
+It's Too easy. but you should know our main function name, it's =gm(query selector)=. 
+
+The main purpose of this function is to select the elements from the web page that we want to work on it.
+
+after that, we can use dot notation to call the methods that are available in Gmsmpl.
